@@ -1,0 +1,320 @@
+---
+import Layout from "../layouts/Layout.astro";
+import "../styles/global.css";
+
+const whatsapp =
+  "https://wa.me/5531983472698?text=" +
+  encodeURIComponent("Olá! Vi o site da Barbearia Mangabeiras e quero agendar um horário.");
+const instagram = "https://instagram.com/barbeariamangabeiras";
+const maps =
+  "https://www.google.com/maps/search/?api=1&query=Barbearia+Mangabeiras+Av+Bandeirantes+452+Mangabeiras+Belo+Horizonte";
+---
+
+<Layout
+  title="Barbearia Mangabeiras — Seu estilo, nosso compromisso | Mangabeiras, Belo Horizonte"
+  description="Barbearia no bairro Mangabeiras, em Belo Horizonte. Corte masculino, barba modelada, sobrancelha e hidratação. Agendamento pelo WhatsApp. Av. Bandeirantes, 452."
+>
+  <!-- Header -->
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="#topo" class="flex items-center gap-3">
+        <img src="/logo.svg" alt="Barbearia Mangabeiras" class="h-9 w-auto" width="168" height="36" />
+      </a>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-cream/80 md:flex">
+        <a href="#servicos" class="hover:text-ember">Serviços</a>
+        <a href="#como-funciona" class="hover:text-ember">Como funciona</a>
+        <a href="#a-casa" class="hover:text-ember">A casa</a>
+        <a href="#unidade" class="hover:text-ember">Onde estamos</a>
+      </nav>
+      <a
+        href={whatsapp}
+        target="_blank"
+        rel="noopener"
+        class="rounded-full bg-ember px-4 py-2 text-sm font-bold text-ink transition hover:bg-ember-dark hover:text-white sm:px-5"
+      >
+        Agendar no WhatsApp
+      </a>
+    </div>
+    <div class="barber-stripe h-1.5 w-full"></div>
+  </header>
+
+  <main id="topo">
+    <!-- Hero -->
+    <section class="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+      <div
+        class="pointer-events-none absolute inset-0 opacity-[0.07]"
+        style="background-image: radial-gradient(circle at 1px 1px, #f97316 1px, transparent 0); background-size: 28px 28px;"
+      ></div>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <img src="/logo.svg" alt="Logo Barbearia Mangabeiras" class="h-24 w-auto sm:h-28" width="448" height="96" />
+        <p class="mt-6 inline-flex items-center gap-2 rounded-full border border-ember/40 bg-ember/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-ember">
+          Mangabeiras · Belo Horizonte
+        </p>
+        <h1 class="mt-6 max-w-3xl font-display text-7xl leading-[0.9] tracking-wide text-cream sm:text-8xl lg:text-9xl">
+          SEU ESTILO,<br />
+          <span class="text-ember">NOSSO COMPROMISSO.</span>
+        </h1>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-cream/75">
+          Corte masculino, barba modelada, sobrancelha e hidratação no
+          Mangabeiras. Atendimento personalizado, ambiente climatizado e
+          agendamento direto no WhatsApp.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener"
+            class="rounded-full bg-ember px-6 py-3.5 font-bold text-ink transition hover:bg-ember-dark hover:text-white"
+          >
+            Agendar pelo WhatsApp
+          </a>
+          <a
+            href="#unidade"
+            class="rounded-full border border-cream/30 px-6 py-3.5 font-bold text-cream transition hover:border-ember hover:text-ember"
+          >
+            Ver endereço e horários
+          </a>
+        </div>
+        <dl class="mt-12 flex flex-wrap gap-x-10 gap-y-4">
+          <div>
+            <dt class="text-xs font-semibold uppercase tracking-widest text-sand">Atendimento</dt>
+            <dd class="font-display text-3xl tracking-wide text-cream">Terça a sábado</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold uppercase tracking-widest text-sand">A partir das</dt>
+            <dd class="font-display text-3xl tracking-wide text-cream">08h</dd>
+          </div>
+          <div>
+            <dt class="text-xs font-semibold uppercase tracking-widest text-sand">Agendamento</dt>
+            <dd class="font-display text-3xl tracking-wide text-cream">Só no WhatsApp</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="overflow-hidden border-y border-white/10 bg-coal py-3">
+      <div class="animate-marquee flex w-max gap-8 whitespace-nowrap font-display text-2xl tracking-widest text-cream/70">
+        <span>CORTE ✦ BARBA ✦ SOBRANCELHA ✦ HIDRATAÇÃO ✦ ESTILO É ATITUDE ✦ MANGABEIRAS BH ✦ CORTE ✦ BARBA ✦ SOBRANCELHA ✦ HIDRATAÇÃO ✦ ESTILO É ATITUDE ✦ MANGABEIRAS BH ✦&nbsp;</span>
+        <span>CORTE ✦ BARBA ✦ SOBRANCELHA ✦ HIDRATAÇÃO ✦ ESTILO É ATITUDE ✦ MANGABEIRAS BH ✦ CORTE ✦ BARBA ✦ SOBRANCELHA ✦ HIDRATAÇÃO ✦ ESTILO É ATITUDE ✦ MANGABEIRAS BH ✦&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- Serviços -->
+    <section id="servicos" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
+      <p class="text-xs font-bold uppercase tracking-[0.3em] text-ember">Serviços</p>
+      <h2 class="mt-2 font-display text-5xl tracking-wide text-cream sm:text-6xl">O QUE A GENTE FAZ</h2>
+      <p class="mt-3 max-w-2xl text-cream/70">
+        Estilo, confiança e atitude — do corte ao acabamento. Valores sob
+        consulta: chama no WhatsApp e confirma o que você precisa.
+      </p>
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-2xl border border-white/10 bg-coal p-6">
+          <p class="font-display text-4xl text-ember">01</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">CORTE MASCULINO</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            Corte com acabamento, incluindo degradê. O estilo que você pedir,
+            feito com calma e atenção.
+          </p>
+          <p class="mt-4 text-sm font-bold text-ember">Valor sob consulta</p>
+        </article>
+        <article class="rounded-2xl border border-white/10 bg-coal p-6">
+          <p class="font-display text-4xl text-ember">02</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">BARBA MODELADA</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            Barba desenhada e alinhada, com o formato certo para o seu rosto.
+          </p>
+          <p class="mt-4 text-sm font-bold text-ember">Valor sob consulta</p>
+        </article>
+        <article class="rounded-2xl border border-white/10 bg-coal p-6">
+          <p class="font-display text-4xl text-ember">03</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">SOBRANCELHA</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            Sobrancelha alinhada para fechar o visual com o corte e a barba.
+          </p>
+          <p class="mt-4 text-sm font-bold text-ember">Valor sob consulta</p>
+        </article>
+        <article class="rounded-2xl border border-white/10 bg-coal p-6">
+          <p class="font-display text-4xl text-ember">04</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">HIDRATAÇÃO</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            Hidratação capilar para o cabelo ficar macio, com brilho e fácil
+            de arrumar no dia a dia.
+          </p>
+          <p class="mt-4 text-sm font-bold text-ember">Valor sob consulta</p>
+        </article>
+        <article class="rounded-2xl border border-white/10 bg-coal p-6">
+          <p class="font-display text-4xl text-ember">05</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">PIGMENTAÇÃO</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            Pigmentação para realçar o corte e a barba, com acabamento
+            natural.
+          </p>
+          <p class="mt-4 text-sm font-bold text-ember">Valor sob consulta</p>
+        </article>
+        <article class="rounded-2xl border border-ember/50 bg-coal p-6">
+          <p class="font-display text-4xl text-ember">06</p>
+          <h3 class="mt-3 font-display text-3xl tracking-wide text-cream">CORTE + BARBA</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">
+            O combo completo: corte e barba na mesma visita, saindo pronto.
+            Mais que um corte, é autoestima.
+          </p>
+          <p class="mt-4 text-sm font-bold text-ember">Valor sob consulta</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Como funciona -->
+    <section id="como-funciona" class="scroll-mt-24 border-y border-white/10 bg-coal">
+      <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
+        <p class="text-xs font-bold uppercase tracking-[0.3em] text-ember">Como funciona</p>
+        <h2 class="mt-2 font-display text-5xl tracking-wide text-cream sm:text-6xl">AGENDA PELO WHATSAPP. SIMPLES ASSIM.</h2>
+        <div class="mt-10 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-2xl bg-smoke p-6">
+            <p class="font-display text-5xl text-ember">1</p>
+            <h3 class="mt-3 font-display text-2xl tracking-wide text-cream">CHAME NO WHATSAPP</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">Fala o que você quer — corte, barba, sobrancelha ou o combo — e confirma valores e horários.</p>
+          </div>
+          <div class="rounded-2xl bg-smoke p-6">
+            <p class="font-display text-5xl text-ember">2</p>
+            <h3 class="mt-3 font-display text-2xl tracking-wide text-cream">AGENDE SEU HORÁRIO</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">Escolha o melhor dia e hora. O atendimento é de terça a sábado, a partir das 8h.</p>
+          </div>
+          <div class="rounded-2xl bg-smoke p-6">
+            <p class="font-display text-5xl text-ember">3</p>
+            <h3 class="mt-3 font-display text-2xl tracking-wide text-cream">CHEGUE E RELAXE</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">Ambiente climatizado, atendimento personalizado e profissionais qualificados esperando por você.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- A casa -->
+    <section id="a-casa" class="mx-auto max-w-6xl scroll-mt-24 px-4 py-16 sm:px-6 sm:py-24">
+      <p class="text-xs font-bold uppercase tracking-[0.3em] text-ember">A casa</p>
+      <h2 class="mt-2 font-display text-5xl tracking-wide text-cream sm:text-6xl">MAIS QUE UMA BARBEARIA</h2>
+      <p class="mt-3 max-w-2xl text-cream/70">
+        Um espaço moderno no Mangabeiras, com tema automotivo — até a frente
+        de um Fusca preto está na parede — cadeiras clássicas de couro,
+        parede de pedra e TVs para acompanhar o jogo enquanto você espera.
+      </p>
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-white/10 bg-coal p-6">
+          <h3 class="font-display text-2xl tracking-wide text-cream">TEMA AUTOMOTIVO</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">Fusca na parede, semáforo decorativo e clima de garagem clássica.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-coal p-6">
+          <h3 class="font-display text-2xl tracking-wide text-cream">AMBIENTE CLIMATIZADO</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">Conforto para esperar e para cortar, em qualquer dia.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-coal p-6">
+          <h3 class="font-display text-2xl tracking-wide text-cream">ATENDIMENTO PERSONALIZADO</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">Cada cliente com o tempo e a atenção que o visual dele pede.</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-coal p-6">
+          <h3 class="font-display text-2xl tracking-wide text-cream">PROFISSIONAIS QUALIFICADOS</h3>
+          <p class="mt-2 text-sm leading-relaxed text-cream/70">Equipe experiente em corte, barba e acabamento masculino.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unidade -->
+    <section id="unidade" class="mx-auto max-w-6xl scroll-mt-24 px-4 pb-16 sm:px-6 sm:pb-24">
+      <p class="text-xs font-bold uppercase tracking-[0.3em] text-ember">Onde estamos</p>
+      <h2 class="mt-2 font-display text-5xl tracking-wide text-cream sm:text-6xl">NO MANGABEIRAS, FÁCIL DE ACHAR</h2>
+      <div class="mt-10 grid gap-4 md:grid-cols-5">
+        <article class="overflow-hidden rounded-2xl border border-white/10 bg-coal md:col-span-3">
+          <div class="barber-stripe-thin h-2 w-full"></div>
+          <div class="p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.3em] text-ember">Endereço</p>
+            <h3 class="mt-2 font-display text-4xl tracking-wide text-cream">AV. BANDEIRANTES, 452</h3>
+            <p class="mt-2 text-lg text-cream/80">Av. Bandeirantes, 452 — Mangabeiras<br />Belo Horizonte · MG</p>
+            <dl class="mt-5 space-y-1 text-sm text-cream/70">
+              <div class="flex justify-between gap-4"><dt>Terça a sábado</dt><dd class="font-semibold text-cream">A partir das 8h</dd></div>
+              <div class="flex justify-between gap-4"><dt>Domingo e segunda</dt><dd class="font-semibold text-cream">Sem atendimento informado</dd></div>
+            </dl>
+            <p class="mt-4 text-xs text-sand">Horário de fechamento a confirmar no WhatsApp.</p>
+            <a href={maps} target="_blank" rel="noopener" class="mt-6 inline-block rounded-full border border-cream/30 px-5 py-2.5 text-sm font-bold text-cream transition hover:border-ember hover:text-ember">
+              Como chegar →
+            </a>
+          </div>
+        </article>
+        <article class="overflow-hidden rounded-2xl border border-ember/50 bg-coal md:col-span-2">
+          <div class="p-6 sm:p-8">
+            <p class="text-xs font-bold uppercase tracking-[0.3em] text-ember">Contato direto</p>
+            <h3 class="mt-2 font-display text-4xl tracking-wide text-cream">AGENDE AGORA</h3>
+            <p class="mt-2 text-sm leading-relaxed text-cream/70">
+              O agendamento é só pelo WhatsApp. Chama, escolhe o serviço e
+              marca o seu horário.
+            </p>
+            <a href={whatsapp} target="_blank" rel="noopener" class="mt-6 inline-block rounded-full bg-ember px-5 py-3 font-bold text-ink transition hover:bg-ember-dark hover:text-white">
+              WhatsApp · (31) 98347-2698
+            </a>
+            <p class="mt-4 text-sm text-cream/70">
+              Instagram: <a href={instagram} target="_blank" rel="noopener" class="font-semibold text-ember hover:underline">@barbeariamangabeiras</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CTA final -->
+    <section class="mx-auto max-w-6xl px-4 pb-16 sm:px-6 sm:pb-24">
+      <div class="relative overflow-hidden rounded-3xl bg-ember px-6 py-12 text-center sm:px-12">
+        <div class="barber-stripe-thin absolute inset-x-0 top-0 h-2"></div>
+        <h2 class="font-display text-5xl tracking-wide text-ink sm:text-6xl">SEU ESTILO COMEÇA COM UM BOM CORTE.</h2>
+        <p class="mx-auto mt-3 max-w-md text-ink/80">
+          Mais que um corte, é atitude. Chama no WhatsApp e garante o seu
+          horário no Mangabeiras.
+        </p>
+        <div class="mt-8 flex flex-wrap justify-center gap-3">
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener"
+            class="rounded-full bg-ink px-6 py-3.5 font-bold text-cream transition hover:bg-coal"
+          >
+            WhatsApp · (31) 98347-2698
+          </a>
+          <a
+            href={instagram}
+            target="_blank"
+            rel="noopener"
+            class="rounded-full border-2 border-ink/70 px-6 py-3.5 font-bold text-ink transition hover:bg-ink/10"
+          >
+            Instagram · @barbeariamangabeiras
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-coal">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <p class="flex items-center gap-3">
+            <img src="/logo.svg" alt="Barbearia Mangabeiras" class="h-10 w-auto" width="187" height="40" />
+          </p>
+          <p class="mt-3 text-sm text-cream/60">Seu estilo, nosso compromisso. Mangabeiras, Belo Horizonte.</p>
+        </div>
+        <div class="text-sm text-cream/70">
+          <p>Av. Bandeirantes, 452 — Mangabeiras, Belo Horizonte · MG</p>
+          <p class="mt-1">
+            <a href={whatsapp} target="_blank" rel="noopener" class="text-ember hover:underline">(31) 98347-2698</a>
+            <span class="mx-2 text-sand">·</span>
+            <a href={instagram} target="_blank" rel="noopener" class="text-ember hover:underline">@barbeariamangabeiras</a>
+          </p>
+        </div>
+      </div>
+      <div class="mt-8 border-t border-white/10 pt-6 text-xs leading-relaxed text-sand">
+        <p>
+          Site de demonstração — proposta de Felipe Souza. Informações
+          públicas da Barbearia Mangabeiras (Instagram e diretórios); preços e
+          horário de fechamento a confirmar com a barbearia.
+        </p>
+      </div>
+    </div>
+  </footer>
+</Layout>

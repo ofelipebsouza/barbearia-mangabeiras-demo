@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Barbearia Mangabeiras">
+  <rect width="64" height="64" rx="14" fill="#f97316" />
+  <g stroke="#ffffff" stroke-width="4.5" fill="none" stroke-linecap="round">
+    <circle cx="20" cy="24" r="6" />
+    <circle cx="20" cy="40" r="6" />
+    <line x1="25" y1="27" x2="48" y2="46" />
+    <line x1="25" y1="37" x2="48" y2="18" />
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" role="img" aria-label="Barbearia Mangabeiras">
+  <!-- Tesoura -->
+  <g stroke="#f97316" stroke-width="7" fill="none" stroke-linecap="round">
+    <circle cx="34" cy="42" r="13" />
+    <circle cx="34" cy="82" r="13" />
+    <line x1="45" y1="49" x2="104" y2="100" />
+    <line x1="45" y1="75" x2="104" y2="24" />
+  </g>
+  <!-- Wordmark -->
+  <text x="122" y="72" font-family="'Bebas Neue', 'Arial Narrow', sans-serif" font-size="62" letter-spacing="4" fill="#f5f1ea">MANGABEIRAS</text>
+  <text x="124" y="104" font-family="Inter, system-ui, sans-serif" font-size="19" font-weight="700" letter-spacing="14" fill="#f97316">BARBEARIA</text>
+</svg>
